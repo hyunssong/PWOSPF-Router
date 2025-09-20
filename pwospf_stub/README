@@ -1,0 +1,20 @@
+# CSC 525: Principles of Computer Networking - Project 2
+
+Team Members:
+
+Rupal Jain jainrupal@arizona.edu, 
+Sarah Hyunju Song hyunjusong@arizona.edu
+
+## Description:
+
+This assignment is to implement a link-state routing protocol, PWOSPF, based on phase 1
+simple router, such that the router can build its own routing table from link-state routing
+messages, and detect link failures and recover.
+
+## Test cases 
+Below test cases were all tested:
+
+Step0. Rebase with new stub code and test phase 1 topology (top313)
+Step1. Run multiple routers and test topology (top114)
+
+We were able to see the expected results from our router implementation.
